@@ -1,3 +1,6 @@
 name = "binhub"
 main = "worker.js"
-compatibility_date = "2026-11-01"
+compatibility_date = "2026-11-29"
+
+[observability]
+enabled = true
